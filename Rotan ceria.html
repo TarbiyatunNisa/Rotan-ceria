@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aura Tote - Effortless Style, Naturally</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#A16207", // A warm, earthy brown from the sandals
+            "background-light": "#FDFBF7", // A soft, off-white inspired by the dress
+            "background-dark": "#262626", // A dark charcoal
+            "text-light": "#171717", // Near-black for light mode
+            "text-dark": "#E5E5E5" // Light gray for dark mode
+          },
+          fontFamily: {
+            display: ["Playfair Display", "serif"],
+            sans: ["Poppins", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.5rem", // 8px
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark font-sans antialiased">
+<div id="root">
+<header class="fixed top-0 left-0 right-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto px-6 py-4 flex justify-between items-center">
+<a class="text-2xl font-display font-bold text-text-light dark:text-text-dark" href="#">AURA</a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="hover:text-primary dark:hover:text-primary transition-colors" href="#features">Features</a>
+<a class="hover:text-primary dark:hover:text-primary transition-colors" href="#collection">Collection</a>
+<a class="hover:text-primary dark:hover:text-primary transition-colors" href="#reviews">Reviews</a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="bg-primary text-white px-5 py-2 rounded-full font-semibold hover:bg-opacity-90 transition-colors text-sm">Shop Now</button>
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors" id="theme-toggle">
+<span class="material-symbols-outlined block dark:hidden">dark_mode</span>
+<span class="material-symbols-outlined hidden dark:block">light_mode</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<section class="pt-24 md:pt-32 pb-16">
+<div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+<div class="text-center md:text-left">
+<h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Effortless Style, Naturally Woven.</h1>
+<p class="mt-6 mb-8 text-lg text-gray-700 dark:text-gray-300">Discover the Aura tote, a masterpiece of traditional craftsmanship and modern design. Handwoven with sustainable materials, it's the perfect companion for your everyday adventures.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+<a class="bg-primary text-white px-8 py-3 rounded-full font-semibold text-lg hover:bg-opacity-90 transition-transform hover:scale-105 shadow-lg" href="#">Shop The Collection</a>
+<a class="bg-gray-200 dark:bg-gray-700 text-text-light dark:text-text-dark px-8 py-3 rounded-full font-semibold text-lg hover:bg-gray-300 dark:hover:bg-gray-600 transition-transform hover:scale-105" href="#features">Learn More</a>
+</div>
+</div>
+<div class="relative">
+<div class="absolute inset-0 bg-primary/10 dark:bg-primary/20 rounded-full blur-3xl -z-10"></div>
+<img alt="Model in a white dress standing in a garden holding a woven tote bag." class="rounded-lg shadow-2xl w-full h-auto object-cover aspect-[4/5]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9Tt4H_Ve9GuGz6Jdjm0Amr_uw4-CnJa2MMqDb39RnREyx2pG9svnzz2OVp6VCTfJKTjX694Yl23il6WGlMuG6dimpBbxx1qmdSLYb7LP_FuxT987QlmjYsIoe-EPDi0ofc8I7CCUbf2aohp26ySEIxQw8PFJuJUFn9ldkajPGjdn4E75HfXtFgIWeK3tEmOrCTUAt6nGn34g98cdBEBHPPtHVjzjZ3QMBavLNffnHCrw4D5MFLJ9yj7OcJ1tum-lOCdCoNBDfuQ"/>
+</div>
+</div>
+</section>
+<section class="py-16 bg-gray-100 dark:bg-gray-800" id="features">
+<div class="container mx-auto px-6 text-center">
+<h2 class="font-display text-3xl md:text-4xl font-bold mb-4">Designed for Life's Moments</h2>
+<p class="max-w-2xl mx-auto text-gray-600 dark:text-gray-400 mb-12">Every detail is crafted with intention and care.</p>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">eco</span>
+<h3 class="font-bold text-xl mb-2">Sustainable Materials</h3>
+<p class="text-gray-600 dark:text-gray-400">Woven from ethically sourced, natural fibers that are both durable and beautiful.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">handyman</span>
+<h3 class="font-bold text-xl mb-2">Artisan Crafted</h3>
+<p class="text-gray-600 dark:text-gray-400">Each bag is meticulously handcrafted by skilled artisans, making every piece unique.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">all_inbox</span>
+<h3 class="font-bold text-xl mb-2">Spacious &amp; Versatile</h3>
+<p class="text-gray-600 dark:text-gray-400">Generously sized to carry all your essentials, from market days to beach getaways.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16" id="collection">
+<div class="container mx-auto px-6">
+<div class="text-center mb-12">
+<h2 class="font-display text-3xl md:text-4xl font-bold mb-4">Explore the Collection</h2>
+<p class="max-w-2xl mx-auto text-gray-600 dark:text-gray-400">Find the perfect style that speaks to you.</p>
+</div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group">
+<div class="overflow-hidden rounded-lg mb-4">
+<img alt="Front view of model holding the woven tote bag in a lush garden." class="w-full h-auto object-cover aspect-[4/5] group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPtkt2PvxGR6UFmKPMc97LIwW6_iP4h5YVtCfIapVE9swbz_1HHm1rGP1jwK0jqjGXZam28hwinuGMnq7eDr2_3hMo0dJPPdHw5vzPICOdIBQ5DRcFbkuCBj9OCr6dbtxyOyfLtwj4fD9q6QFqycGGs3VaLuXAzN38rlGL5FO0MO5996vZ3wwQiDoO9p0t_iOCOM0_67IdvqtbYsz2s1YRShQd4SoA4NxD4q3Dn_cIFnQVEbQmcc3YfIiijOBcB5rVg_IdJJVePw"/>
+</div>
+<h3 class="font-bold text-lg">The Classic Aura Tote</h3>
+<p class="text-primary font-semibold">$129.00</p>
+</div>
+<div class="group">
+<div class="overflow-hidden rounded-lg mb-4 bg-gray-200 dark:bg-gray-700">
+<img alt="Side view of model with the woven tote bag." class="w-full h-auto object-cover aspect-[4/5] group-hover:scale-105 transition-transform duration-300 opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuHm5OU-Jy7murKKYlRQqp4XL6cdsNlt0w6wfTzFYplCSSNFR-5lFbI-GzJkWxWra-mh4FJon6jwgE6j7XXb7RbJ0Hr6cmGcjlC6Ovf7oGxLrQBOWwgrKHAdBwAFeSFNyztzqpqQHR6VwOjzmv43Ygb0ALVOkoJLy4p_EyXDMGjET63T-96gkWG-JMX5k8VKWbukWNkVvrEZJYtjqKHCxoDruCMpaBbaEYhigZpNnRWR9Auj-u_iqKeQBcRRAzbJSxTz8pEP-eow"/>
+</div>
+<h3 class="font-bold text-lg">The Meadow Crossbody</h3>
+<p class="text-primary font-semibold">$99.00</p>
+</div>
+<div class="group">
+<div class="overflow-hidden rounded-lg mb-4 bg-gray-200 dark:bg-gray-700">
+<img alt="Close-up on the woven pattern of the bag." class="w-full h-auto object-cover aspect-[4/5] group-hover:scale-105 transition-transform duration-300 opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKkoAfCWNmOmEdSzoQgkBw2Il__cBfVvR5-6LtIcwU_8t4v6pvW3vetAlXoxJ87mRtKNtFdNP3rj-eHMxvwQoez_5U3hABBg7e-iNWPCaNud1jl15MPMbnUGXX9h1WXXzHGuL51mpwa2IEiOIrwM67hqLgtV4g9sHfiF3WQvzRNPyeJoNLFUivpQmzFQXm3TsnirM8OK4dIDij44JbHxICtPbjSSHwpLD57m-uUn8vNIm8N-tbekWzXodExpeH5z2-Bqmk5_Qa5A"/>
+</div>
+<h3 class="font-bold text-lg">The Sunseeker Clutch</h3>
+<p class="text-primary font-semibold">$79.00</p>
+</div>
+</div>
+<div class="text-center mt-12">
+<a class="bg-primary text-white px-8 py-3 rounded-full font-semibold text-lg hover:bg-opacity-90 transition-transform hover:scale-105 shadow-lg" href="#">View All Products</a>
+</div>
+</div>
+</section>
+<section class="py-16 bg-gray-100 dark:bg-gray-800" id="reviews">
+<div class="container mx-auto px-6">
+<div class="text-center mb-12">
+<h2 class="font-display text-3xl md:text-4xl font-bold mb-4">What Our Customers Say</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-8 text-center">
+<div class="bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md">
+<div class="flex justify-center text-primary mb-2">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="italic text-gray-600 dark:text-gray-400">"Absolutely in love with my Aura tote! It's stunning, practical, and I get compliments everywhere I go."</p>
+<p class="font-semibold mt-4">- Jessica L.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md">
+<div class="flex justify-center text-primary mb-2">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="italic text-gray-600 dark:text-gray-400">"The craftsmanship is exceptional. You can feel the quality and care that went into making this bag."</p>
+<p class="font-semibold mt-4">- Emily R.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md">
+<div class="flex justify-center text-primary mb-2">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star_half</span>
+</div>
+<p class="italic text-gray-600 dark:text-gray-400">"My new favorite bag for the farmer's market. It holds so much and looks so chic."</p>
+<p class="font-semibold mt-4">- Sarah P.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-background-light dark:bg-background-dark border-t border-gray-200 dark:border-gray-700">
+<div class="container mx-auto px-6 py-12">
+<div class="grid md:grid-cols-4 gap-8">
+<div>
+<h3 class="text-xl font-display font-bold mb-4">AURA</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Timeless design, sustainably crafted.</p>
+</div>
+<div>
+<h4 class="font-semibold mb-4">Shop</h4>
+<ul class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">New Arrivals</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Totes</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Crossbodies</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Sale</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold mb-4">About</h4>
+<ul class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Our Story</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Craftsmanship</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Sustainability</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold mb-4">Connect</h4>
+<p class="text-sm text-gray-600 dark:text-gray-400 mb-2">Join our newsletter for 10% off your first order.</p>
+<form class="flex">
+<input class="w-full rounded-l-md border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-800 focus:ring-primary focus:border-primary text-sm" placeholder="Your email" type="email"/>
+<button class="bg-primary text-white p-2 rounded-r-md hover:bg-opacity-90 transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</form>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-gray-200 dark:border-gray-700 text-center text-sm text-gray-500 dark:text-gray-400">
+<p>© 2024 Aura. All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+<script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const htmlEl = document.documentElement;
+    themeToggle.addEventListener('click', () => {
+      if (htmlEl.classList.contains('dark')) {
+        htmlEl.classList.remove('dark');
+        localStorage.setItem('theme', 'light');
+      } else {
+        htmlEl.classList.add('dark');
+        localStorage.setItem('theme', 'dark');
+      }
+    });
+    if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      htmlEl.classList.add('dark');
+    } else {
+      htmlEl.classList.remove('dark');
+    }
+  </script>
+
+</body></html>
